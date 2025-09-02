@@ -1,0 +1,23 @@
+name: item_search_app
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.10.0 # Adicionando Firebase Core
+  cloud_firestore: ^4.5.0 # Adicionando Firestore
+  provider: ^6.1.2 # Manter provider, se necessário para gerenciamento de estado
+  flutter_barcode_scanner: ^2.0.0 # Manter scanner de código de barras
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

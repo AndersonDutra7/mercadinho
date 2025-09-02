@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "363056329347",
+    "project_id": "ifood-clone-1b9b8",
+    "storage_bucket": "ifood-clone-1b9b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363056329347:android:e08e486901dd688e3161b6",
+        "android_client_info": {
+          "package_name": "com.example.ifood_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5LQL3aCbdosbNkp4FbMWs0GdCVS_0Ums"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

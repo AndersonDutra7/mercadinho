@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "745176648786",
+    "project_id": "item-search-app",
+    "storage_bucket": "item-search-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745176648786:android:ae67e1cca55cfca31be38b",
+        "android_client_info": {
+          "package_name": "com.example.item_search_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZ4K7LzO-6ddgwmH5KShBCL1W14IxlB1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
